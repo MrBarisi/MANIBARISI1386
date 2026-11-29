@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رواق | کتابخانهٔ آموزشی متن، کتاب و فیلم</title>
+<meta name="description" content="رواق، کتابخانهٔ آموزشی فارسی: متن، کتاب و فیلم آموزشی با مسیرهای یادگیری مرحله‌به‌مرحله.">
+<meta name="theme-color" content="#0A1020">
+<meta property="og:title" content="رواق | کتابخانهٔ آموزشی">
+<meta property="og:description" content="متن، کتاب و فیلم آموزشی؛ همه یک‌جا و قدم‌به‌قدم.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📚%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&family=Noto+Naskh+Arabic:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header class="nav"><div class="in">
+<a class="logo" href="#top">رواق</a>
+<nav><a href="#library">کتابخانه</a><a href="#paths">مسیرهای یادگیری</a><a href="#how">چطور کار می‌کند</a><a href="#plans">عضویت</a><a href="#faq">سؤالات متداول</a></nav>
+<a class="btn ghost" href="#plans">ورود</a><a class="btn" href="#plans">ثبت‌نام</a>
+</div></header>
+
+<main>
+<section class="hero" id="top"><div class="wrap">
+<h1 class="rv">متن، کتاب و فیلم آموزشی؛ <em>همه در یک کتابخانه</em></h1>
+<p class="lead rv">هر موضوعی را پیدا کن، نمونه‌اش را رایگان ببین و با مسیر یادگیری آماده قدم‌به‌قدم جلو برو.</p>
+<form class="search rv" id="searchForm" role="search">
+<input id="q" type="search" placeholder="مثلاً پایتون، انگلیسی، سئو..." aria-label="جست‌وجو در کتابخانه">
+<div class="tabs" id="tabs">
+<button type="button" class="tab" aria-pressed="true" data-t="all">همه</button>
+<button type="button" class="tab" aria-pressed="false" data-t="text">متن</button>
+<button type="button" class="tab" aria-pressed="false" data-t="book">کتاب</button>
+<button type="button" class="tab" aria-pressed="false" data-t="video">فیلم</button>
+</div></form>
+<div class="cta-row rv"><a class="btn" href="#library">مشاهدهٔ کتابخانه</a><a class="btn ghost" href="#paths">مسیرهای یادگیری</a></div>
+</div></section>
+
+<section class="stats"><div class="wrap reveal"><div class="box">
+<div><b data-n="2500">+۲٬۵۰۰</b><span>فیلم آموزشی</span></div>
+<div><b data-n="800">+۸۰۰</b><span>کتاب</span></div>
+<div><b data-n="12000">+۱۲٬۰۰۰</b><span>مقاله</span></div>
+<div><b data-n="120000">+۱۲۰٬۰۰۰</b><span>زبان‌آموز (آمار نمونه)</span></div>
+</div></div></section>
+
+<section id="library"><div class="wrap">
+<div class="head reveal"><h2>کتابخانه</h2><span id="count"></span></div>
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="paths"><div class="wrap">
+<div class="head reveal"><h2>مسیرهای یادگیری</h2><span>ترتیب مطالعه را ما چیده‌ایم</span></div>
+<div class="cols">
+<div class="panel path reveal"><h3>برنامه‌نویسی وب</h3><p>۵ مرحله، حدود ۴۰ ساعت</p><ol><li>اینترنت چطور کار می‌کند (متن)</li><li>HTML و CSS (فیلم)</li><li>اصول طراحی سایت (کتاب)</li><li>جاوااسکریپت از صفر (فیلم)</li><li>پروژهٔ پایانی</li></ol></div>
+<div class="panel path reveal"><h3>انگلیسی برای کار</h3><p>۴ مرحله، حدود ۲۵ ساعت</p><ol><li>۵۰۰ لغت پرکاربرد (کتاب)</li><li>مکالمهٔ روزمره (فیلم)</li><li>ایمیل‌نویسی حرفه‌ای (متن)</li><li>تمرین مصاحبه</li></ol></div>
+<div class="panel path reveal"><h3>شروع کسب‌وکار</h3><p>۴ مرحله، حدود ۱۵ ساعت</p><ol><li>اعتبارسنجی ایده (متن)</li><li>مالی شخصی (فیلم)</li><li>بازاریابی اولیه (کتاب)</li><li>طرح اجرایی</li></ol></div>
+</div></div></section>
+
+<section id="how"><div class="wrap">
+<div class="head reveal"><h2>چطور کار می‌کند</h2></div>
+<div class="cols">
+<div class="panel step reveal"><b>۱</b><h3>پیدا کن</h3><p>موضوعت را جست‌وجو کن یا یک مسیر یادگیری آماده انتخاب کن.</p></div>
+<div class="panel step reveal"><b>۲</b><h3>نمونه را ببین</h3><p>جلسهٔ اول فیلم‌ها و فصل اول کتاب‌ها رایگان است.</p></div>
+<div class="panel step reveal"><b>۳</b><h3>پیشرفتت را دنبال کن</h3><p>هر محتوایی را که تمام کنی ثبت می‌شود و مرحلهٔ بعد را نشانت می‌دهیم.</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<div class="head reveal"><h2>نظر زبان‌آموزان</h2><span>نمونه</span></div>
+<div class="cols">
+<div class="panel quote reveal"><p>مسیر یادگیری باعث شد بدانم بعد از هر درس سراغ چه چیزی بروم.</p><span class="meta">سارا، دانشجوی کامپیوتر</span></div>
+<div class="panel quote reveal"><p>کتاب و فیلم کنار هم بودند و دیگر لازم نبود چند سایت را باز کنم.</p><span class="meta">امیر، کارمند</span></div>
+<div class="panel quote reveal"><p>نسخهٔ رایگان کمک کرد قبل از خرید مطمئن شوم.</p><span class="meta">مینا، فریلنسر</span></div>
+</div></div></section>
+
+<section id="plans"><div class="wrap">
+<div class="head reveal"><h2>عضویت</h2><span>هر زمان لغو کن</span></div>
+<div class="cols" style="max-width:780px">
+<div class="panel plan reveal"><h3>رایگان</h3><div class="big">۰ تومان</div><ul><li>مقاله‌ها و نمونهٔ فصل کتاب‌ها</li><li>جلسهٔ اول هر فیلم</li></ul><a class="btn ghost" href="#library">شروع کن</a></div>
+<div class="panel plan pro reveal"><h3>عضویت کامل</h3><div class="big">نمونه: ۱۹۹ هزار تومان در ماه</div><ul><li>همهٔ فیلم‌ها و کتاب‌ها</li><li>مسیرهای یادگیری و پیگیری پیشرفت</li><li>دانلود برای مطالعهٔ آفلاین</li></ul><a class="btn" href="#top">عضو شو</a></div>
+</div></div></section>
+
+<section id="faq"><div class="wrap" style="max-width:780px">
+<div class="head reveal"><h2>سؤالات متداول</h2></div>
+<details><summary>آیا می‌توانم قبل از خرید محتوا را ببینم؟</summary><p>بله. جلسهٔ اول فیلم‌ها و فصل اول کتاب‌ها رایگان است.</p></details>
+<details><summary>کتاب‌ها را چطور بخوانم؟</summary><p>داخل خود سایت یا بعد از دانلود، برای مطالعهٔ آفلاین.</p></details>
+<details><summary>عضویت را چطور لغو کنم؟</summary><p>از بخش حساب کاربری، هر زمان بخواهی.</p></details>
+<details><summary>مدرس یا نویسنده چطور همکاری کند؟</summary><p>از بخش همکاری پیام بده. محتوایت را بررسی می‌کنیم و بعد از تأیید منتشر می‌شود.</p></details>
+</div></section>
+
+<section class="cta"><div class="wrap"><div class="panel reveal">
+<h2>دانشت را به دیگران یاد بده</h2>
+<p style="max-width:32em;margin:8px auto 18px">مدرس یا نویسنده هستی؟ فیلم، کتاب یا مقالهٔ خودت را منتشر کن.</p>
+<a class="btn" href="#top">مدرس شو</a>
+<form class="news" onsubmit="event.preventDefault();this.querySelector('button').textContent='ثبت شد'">
+<input type="email" placeholder="ایمیل شما برای خبرنامه" aria-label="ایمیل" required><button class="btn ghost" type="submit">عضو خبرنامه شو</button>
+</form></div></div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div class="brand"><a class="logo" href="#top">رواق</a><p>کتابخانهٔ آموزشی فارسی برای متن، کتاب و فیلم.</p>
+<div class="apps"><a href="#top">دانلود برای اندروید</a><a href="#top">دانلود برای iOS</a></div></div>
+<div><h4>یادگیری</h4><ul><li><a href="#library">همهٔ فیلم‌ها</a></li><li><a href="#library">کتاب‌ها</a></li><li><a href="#library">مقاله‌ها</a></li><li><a href="#paths">مسیرهای یادگیری</a></li></ul></div>
+<div><h4>رواق</h4><ul><li><a href="#top">دربارهٔ ما</a></li><li><a href="#top">فرصت‌های شغلی</a></li><li><a href="#top">وبلاگ</a></li><li><a href="#top">اخبار و رسانه</a></li></ul></div>
+<div><h4>همکاری</h4><ul><li><a href="#top">مدرس شو</a></li><li><a href="#top">سازمان‌ها و شرکت‌ها</a></li><li><a href="#top">همکاری در فروش</a></li></ul></div>
+<div><h4>پشتیبانی</h4><ul><li><a href="#top">مرکز راهنما</a></li><li><a href="#faq">سؤالات متداول</a></li><li><a href="#top">تماس با ما</a></li><li><a href="#top">گزارش مشکل</a></li></ul></div>
+<div><h4>ما را دنبال کن</h4><ul><li><a href="#top">اینستاگرام</a></li><li><a href="#top">تلگرام</a></li><li><a href="#top">یوتیوب</a></li><li><a href="#top">لینکدین</a></li></ul></div>
+</div>
+<div class="fbar">
+<div class="enamad"><span>نماد اعتماد</span><span>ساماندهی</span></div>
+<div>info@example.com · ۰۲۱-۰۰۰۰۰۰۰۰</div>
+<select aria-label="زبان"><option>فارسی</option><option>English</option></select>
+<div><a href="#top">قوانین</a> · <a href="#top">حریم خصوصی</a> · <a href="#top">کپی‌رایت</a></div>
+</div>
+<p style="margin-top:14px;opacity:.75">رواق، نمونهٔ اولیه (دمو). همهٔ محتواها، آمارها و قیمت‌ها نمونه‌اند.</p>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
